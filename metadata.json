@@ -1,0 +1,8 @@
+{
+  "name": "Total Solar Eclipse 2026 & Space Pilot Gallery",
+  "description": "Interactive 3D simulation, space pilot chase gallery, AI-Vision Light Protocol Stage 1 & 2 suite, and LIGHT-FRONTIER Einstein General Relativity & Stokes Polarimetry deck for the August 12, 2026 total eclipse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
